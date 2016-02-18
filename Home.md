@@ -1,5 +1,5 @@
 Welcome to the hello-world wiki!
-```Java
+```ruby
    def myFunction
    end
 ```
